@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap');
+
+@import "tailwindcss";
+
+/* .gradient-bg {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 2rem;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+} */
+
+
+*{
+   font-family: "Syne", sans-serif;
+  font-optical-sizing: auto;
+
+}
+.gradient-bg {
+  height: 100%;
+  background-color: hsla(0, 0%, 100%, 1);
+  background-image:
+    radial-gradient(at 80% 50%, hsla(209, 100%, 83%, 0.8) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, hsla(125, 60%, 80%, 0.8) 0px, transparent 50%),
+    radial-gradient(
+      at 80% 100%,
+      hsla(35, 100%, 87%, 0.8980392156862745) 0px,
+      transparent 50%
+    ),
+    radial-gradient(
+      at 0% 0%,
+      hsla(313, 100%, 91%, 0.8980392156862745) 0px,
+      transparent 50%
+    );
+}
